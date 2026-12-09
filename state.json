@@ -2447,7 +2447,9 @@
 "69e24cb019e23bdf",
 "f38b58ced2db5a0f",
 "b3125dd6c2006ee8",
-"4a8f133f0988f41b"
+"4a8f133f0988f41b",
+"a566f68de59cce2f",
+"fe55eb9e6bfe38c5"
 ],
 "https://fms.edu/": [
 "026d59311feb4176",
@@ -2742,7 +2744,14 @@
 "4c76e658b9e3a0b1",
 "6f61d890b9f55510",
 "b22343150a897264",
-"076c60ada396bc63"
+"076c60ada396bc63",
+"7b2b93291161e784",
+"869e5c00fd0c6cb1",
+"ebf1f06e214b31fe",
+"925c514b4a297351",
+"f381ec6e496fbb27",
+"64ddaa0950cb3342",
+"3c0ecbf1e032fa57"
 ],
 "https://www.iift.ac.in/": [
 "7324ed89ff79a132",
@@ -3605,7 +3614,8 @@
 "cbbbafd3512eccf1",
 "f127710755d26763",
 "9f9253a95bda2a3a",
-"1974c18843564ce5"
+"1974c18843564ce5",
+"8ddb457ed6fd6981"
 ],
 "https://news.google.com/rss/search?q=IIM+campus+OR+initiative+OR+MoU+when:2d&hl=en-IN&gl=IN&ceid=IN:en": [
 "3751cc88fd06fae9",
@@ -3638,7 +3648,8 @@
 "72270003dcade755",
 "9f0effb9aac8462b",
 "206c58d070f79ec2",
-"8b20b89ddca51191"
+"8b20b89ddca51191",
+"9b5f96a43413e5ae"
 ],
 "https://ximb.edu.in/": [
 "7cced649c01e78ea",
@@ -3852,7 +3863,8 @@
 "ec53cc7a79025f2d",
 "d5cb2d059487b85c",
 "30e0db2293d28df6",
-"4083cc8890a54e17"
+"4083cc8890a54e17",
+"c6f341307f43451f"
 ]
 }
 }
