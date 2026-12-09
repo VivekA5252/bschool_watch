@@ -101,7 +101,8 @@ sources:
   - { name: NMIMS Mumbai,     url: "https://www.nmims.edu/",           type: page }
   - { name: SIBM Pune,        url: "https://www.sibmpune.edu.in/",     type: page }
   - { name: IMT Ghaziabad,    url: "https://www.imt.edu/",             type: page }
-  - { name: XIMB Bhubaneswar, url: "https://www.ximb.ac.in/",          type: page }
+  - { name: XIMB Bhubaneswar, url: "https://ximb.edu.in/",             type: page }
+  - { name: XIM University, url: "https://xim.edu.in/",                type: page }
   - { name: MICA,             url: "https://www.mica.ac.in/",          type: page }
   - { name: TISS Mumbai,      url: "https://tiss.edu/",                type: page }
   - { name: Great Lakes,      url: "https://www.greatlakes.edu.in/",   type: page }
