@@ -346,7 +346,8 @@
 "a5bc04ef17729196",
 "9f78a69372ff5fb5",
 "5c40fab88badcda6",
-"aa4c625a707b4ed8"
+"aa4c625a707b4ed8",
+"5381c7bbef79a434"
 ],
 "https://www.iiml.ac.in/": [
 "8d35c063a965940d",
@@ -966,7 +967,8 @@
 "63508fd685662c5b",
 "7f109bd10198a5a9",
 "c88a0102dfa916e6",
-"2f47d7fc3fdaecf1"
+"2f47d7fc3fdaecf1",
+"8b89e54394a10a9f"
 ],
 "https://www.iimtrichy.ac.in/": [
 "c595451dd37a37f9",
@@ -2434,7 +2436,9 @@
 "4e693f9abb9c9007",
 "b74f15fb5df0ad04",
 "a28a9d87e71f51ed",
-"c08e43576a4ebfc0"
+"c08e43576a4ebfc0",
+"79037574c39c160f",
+"38f8a735d9f1d9b4"
 ],
 "https://fms.edu/": [
 "026d59311feb4176",
@@ -2694,7 +2698,14 @@
 "40f88db7de233aa0",
 "6931d457745ada99",
 "30ff9a0df8bbdb82",
-"e7bffdbc5775d8ff"
+"e7bffdbc5775d8ff",
+"6de56f831a9e3914",
+"0263bc9e40785809",
+"d0813a71bf1b0da5",
+"6cd01a4569265def",
+"84bec84305f983ff",
+"844b016a4e8b1f3e",
+"0528f8e7d22b9c44"
 ],
 "https://www.iift.ac.in/": [
 "7324ed89ff79a132",
@@ -3429,7 +3440,8 @@
 "27b698394b2a1b9b",
 "1f61a2c2eae2ce29",
 "6cb7c582cd04e0aa",
-"555410a810891b56"
+"555410a810891b56",
+"68c3cd2594554a37"
 ],
 "https://news.google.com/rss/search?q=CAT+exam+IIM+when:2d&hl=en-IN&gl=IN&ceid=IN:en": [
 "7c9da7d4bf855b38",
@@ -3485,7 +3497,8 @@
 "44036a673f0d363e",
 "2139465fdbb06504",
 "906db64406c2ccf7",
-"e9f3ff6a2459ac06"
+"e9f3ff6a2459ac06",
+"72270003dcade755"
 ],
 "https://news.google.com/rss/search?q=B-school+India+new+programme+launch+when:2d&hl=en-IN&gl=IN&ceid=IN:en": [
 "a59ee4b61195b7ac",
@@ -3524,7 +3537,19 @@
 "a19525ec7828c7e1",
 "d102265d3ca1a462",
 "baa1c9c4ec914f61",
-"a58e3e8106937ede"
+"a58e3e8106937ede",
+"9b8f175513f207d0",
+"64eb47b58524e97d",
+"b36d20c60035f423",
+"b35848c6327222d0",
+"4843d1a0b04785f4",
+"9f818475e703648d",
+"203e6f16a91b0cc0",
+"02ed60407fa0e692",
+"1d7ea17cfc72fc50",
+"a8be5311abb7108d",
+"f2887ce384dda51c",
+"cc93890a5603078b"
 ],
 "https://news.google.com/rss/search?q=IIM+campus+OR+initiative+OR+MoU+when:2d&hl=en-IN&gl=IN&ceid=IN:en": [
 "3751cc88fd06fae9",
@@ -3553,7 +3578,9 @@
 "afe9607f4fa73fa7",
 "30dc9e17ad6de428",
 "ecf5acad2b04f9cb",
-"27b698394b2a1b9b"
+"27b698394b2a1b9b",
+"72270003dcade755",
+"9f0effb9aac8462b"
 ],
 "https://ximb.edu.in/": [
 "7cced649c01e78ea",
@@ -3762,7 +3789,8 @@
 "b1077f7c84693f15",
 "065fb0d6e794c1ae",
 "1d1751e8b62cc9d9",
-"43a73443ba812d11"
+"43a73443ba812d11",
+"0bc9c0e5f1dcd7f3"
 ]
 }
 }
