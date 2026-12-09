@@ -1,0 +1,131 @@
+# Add / remove sources freely. Run `python agent.py check` to test them.
+# type: page  -> new links on the page are detected
+# type: feed  -> RSS/Atom feed entries are detected
+# skip_filter: true -> notify for every new item (no keyword filter)
+#
+# NOTE: Homepages are used because they are the most stable URLs. For less noise
+# and better coverage, replace/add each school's "News", "Admissions" or
+# "Announcements" page URL. Verify them in a browser first.
+
+keywords:
+  - admission
+  - admissions
+  - apply
+  - application
+  - cat
+  - gmat
+  - gre
+  - xat
+  - cmat
+  - snap
+  - nmat
+  - mat
+  - result
+  - shortlist
+  - interview
+  - wat
+  - pi
+  - deadline
+  - registration
+  - notification
+  - brochure
+  - placement
+  - placements
+  - recruit
+  - package
+  - ctc
+  - internship
+  - batch
+  - programme
+  - program
+  - course
+  - mba
+  - pgp
+  - pgdm
+  - executive
+  - launch
+  - introduces
+  - inaugurat
+  - initiative
+  - partnership
+  - mou
+  - collaborat
+  - campus
+  - centre
+  - center
+  - ranking
+  - nirf
+  - accreditation
+  - scholarship
+  - fellowship
+  - announce
+
+sources:
+  # ---------- Exam / admissions bodies ----------
+  - name: CAT (official)
+    url: https://iimcat.ac.in/
+    type: page
+    skip_filter: true
+
+  # ---------- IIMs ----------
+  - { name: IIM Ahmedabad,    url: "https://www.iima.ac.in/",          type: page }
+  - { name: IIM Bangalore,    url: "https://www.iimb.ac.in/",          type: page }
+  - { name: IIM Calcutta,     url: "https://www.iimcal.ac.in/",        type: page }
+  - { name: IIM Lucknow,      url: "https://www.iiml.ac.in/",          type: page }
+  - { name: IIM Kozhikode,    url: "https://iimk.ac.in/",              type: page }
+  - { name: IIM Indore,       url: "https://www.iimidr.ac.in/",        type: page }
+  - { name: IIM Shillong,     url: "https://www.iimshillong.ac.in/",   type: page }
+  - { name: IIM Rohtak,       url: "https://www.iimrohtak.ac.in/",     type: page }
+  - { name: IIM Ranchi,       url: "https://www.iimranchi.ac.in/",     type: page }
+  - { name: IIM Raipur,       url: "https://www.iimraipur.ac.in/",     type: page }
+  - { name: IIM Trichy,       url: "https://www.iimtrichy.ac.in/",     type: page }
+  - { name: IIM Udaipur,      url: "https://www.iimu.ac.in/",          type: page }
+  - { name: IIM Kashipur,     url: "https://www.iimkashipur.ac.in/",   type: page }
+  - { name: IIM Amritsar,     url: "https://www.iimamritsar.ac.in/",   type: page }
+  - { name: IIM Bodh Gaya,    url: "https://www.iimbg.ac.in/",         type: page }
+  - { name: IIM Jammu,        url: "https://www.iimj.ac.in/",          type: page }
+  - { name: IIM Nagpur,       url: "https://www.iimnagpur.ac.in/",     type: page }
+  - { name: IIM Sambalpur,    url: "https://www.iimsambalpur.ac.in/",  type: page }
+  - { name: IIM Sirmaur,      url: "https://www.iimsirmaur.ac.in/",    type: page }
+  - { name: IIM Visakhapatnam, url: "https://www.iimv.ac.in/",         type: page }
+  - { name: IIM Mumbai,       url: "https://www.iimmumbai.ac.in/",     type: page }
+
+  # ---------- Other top B-schools ----------
+  - { name: ISB,              url: "https://www.isb.edu/",             type: page }
+  - { name: XLRI Jamshedpur,  url: "https://www.xlri.ac.in/",          type: page }
+  - { name: FMS Delhi,        url: "https://fms.edu/",                 type: page }
+  - { name: SPJIMR,           url: "https://www.spjimr.org/",          type: page }
+  - { name: MDI Gurgaon,      url: "https://www.mdi.ac.in/",           type: page }
+  - { name: IIFT,             url: "https://www.iift.ac.in/",          type: page }
+  - { name: JBIMS,            url: "https://www.jbims.edu/",           type: page }
+  - { name: NMIMS Mumbai,     url: "https://www.nmims.edu/",           type: page }
+  - { name: SIBM Pune,        url: "https://www.sibmpune.edu.in/",     type: page }
+  - { name: IMT Ghaziabad,    url: "https://www.imt.edu/",             type: page }
+  - { name: XIMB Bhubaneswar, url: "https://www.ximb.ac.in/",          type: page }
+  - { name: MICA,             url: "https://www.mica.ac.in/",          type: page }
+  - { name: TISS Mumbai,      url: "https://tiss.edu/",                type: page }
+  - { name: Great Lakes,      url: "https://www.greatlakes.edu.in/",   type: page }
+  - { name: IIT Bombay SJMSOM, url: "https://www.som.iitb.ac.in/",     type: page }
+  - { name: IIT Delhi DMS,    url: "https://dms.iitd.ac.in/",          type: page }
+
+  # ---------- Web-wide news (Google News RSS, last 2 days) ----------
+  - name: News - IIM admissions
+    url: "https://news.google.com/rss/search?q=IIM+admissions+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
+    type: feed
+    skip_filter: true
+  - name: News - CAT exam
+    url: "https://news.google.com/rss/search?q=CAT+exam+IIM+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
+    type: feed
+    skip_filter: true
+  - name: News - IIM placements
+    url: "https://news.google.com/rss/search?q=IIM+placements+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
+    type: feed
+    skip_filter: true
+  - name: News - B-school launches
+    url: "https://news.google.com/rss/search?q=B-school+India+new+programme+launch+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
+    type: feed
+    skip_filter: true
+  - name: News - IIM campus & initiatives
+    url: "https://news.google.com/rss/search?q=IIM+campus+OR+initiative+OR+MoU+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
+    type: feed
+    skip_filter: true
