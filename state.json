@@ -2459,7 +2459,9 @@
 "babaa4dd22b103f2",
 "d45342a11d3a079c",
 "50c77312dd88b6bf",
-"a700cfebd40f89f6"
+"a700cfebd40f89f6",
+"7ceced6e0a4fb804",
+"7041145e1fe81cea"
 ],
 "https://fms.edu/": [
 "026d59311feb4176",
@@ -2796,7 +2798,13 @@
 "c56ea68a29068320",
 "a5fe80fa5adcb9d4",
 "71310616d4931e6f",
-"f549d2feb172d1c0"
+"f549d2feb172d1c0",
+"49a390fe3cf76b94",
+"8a37762264c3b23a",
+"4e59797102dd3635",
+"177047199f851c5a",
+"579a37043e2100aa",
+"cd88531a9fa3d5c2"
 ],
 "https://www.iift.ac.in/": [
 "7324ed89ff79a132",
@@ -3568,7 +3576,11 @@
 "b50cc09df18940a4",
 "527e39b0242b66f2",
 "3acc38c87dd5bd03",
-"7322687898193f72"
+"7322687898193f72",
+"6ea4f4ba999a11be",
+"d798d5aa139779a4",
+"4230aa679d231186",
+"017c3cdff7be2260"
 ],
 "https://news.google.com/rss/search?q=CAT+exam+IIM+when:2d&hl=en-IN&gl=IN&ceid=IN:en": [
 "7c9da7d4bf855b38",
@@ -3613,7 +3625,12 @@
 "50986d8d7a655d84",
 "a494957a0e7d08fc",
 "7322687898193f72",
-"4f242755f538c723"
+"4f242755f538c723",
+"e95104f5f85c8cfb",
+"7933044ed39fdcbe",
+"6ea4f4ba999a11be",
+"c06a6279e66dbded",
+"d798d5aa139779a4"
 ],
 "https://news.google.com/rss/search?q=IIM+placements+when:2d&hl=en-IN&gl=IN&ceid=IN:en": [
 "3ae8fc502ab43b05",
@@ -3706,7 +3723,11 @@
 "12b9de430086a310",
 "964a3e57d53cffca",
 "e55e234e0bda5128",
-"842ee19eb72e37d1"
+"842ee19eb72e37d1",
+"22e6c27045fd5615",
+"218a401bfd023518",
+"940ccc67d18d9f80",
+"246ec4f9a01f541d"
 ],
 "https://news.google.com/rss/search?q=IIM+campus+OR+initiative+OR+MoU+when:2d&hl=en-IN&gl=IN&ceid=IN:en": [
 "3751cc88fd06fae9",
@@ -3746,7 +3767,10 @@
 "09924bf82cb6eab9",
 "cdc39e56d0efb680",
 "260c325f6f99ab04",
-"5d1e5c24284eb04c"
+"5d1e5c24284eb04c",
+"1ca8f6659b72ea5d",
+"e95104f5f85c8cfb",
+"88913e98f53f0c88"
 ],
 "https://ximb.edu.in/": [
 "7cced649c01e78ea",
@@ -3966,7 +3990,8 @@
 "b42f7d3861e13b3e",
 "190a618c6f39c0bb",
 "f80e77a2a83c3212",
-"05cc27add31fcf72"
+"05cc27add31fcf72",
+"a05bcc304b8ff852"
 ]
 }
 }
