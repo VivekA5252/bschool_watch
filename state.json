@@ -2461,7 +2461,9 @@
 "50c77312dd88b6bf",
 "a700cfebd40f89f6",
 "7ceced6e0a4fb804",
-"7041145e1fe81cea"
+"7041145e1fe81cea",
+"addd8cc908f9e369",
+"6f49588e2afbecea"
 ],
 "https://fms.edu/": [
 "026d59311feb4176",
@@ -2555,7 +2557,8 @@
 "90895ac61789521b",
 "8eab139a4291357d",
 "af626b01243ad313",
-"37b8f04792ab3843"
+"37b8f04792ab3843",
+"6c575984c60260fc"
 ],
 "https://www.mdi.ac.in/": [
 "f204e7cab99c5a0a",
@@ -2804,7 +2807,14 @@
 "4e59797102dd3635",
 "177047199f851c5a",
 "579a37043e2100aa",
-"cd88531a9fa3d5c2"
+"cd88531a9fa3d5c2",
+"920831b6fbf25d3d",
+"e696f3c542b81e78",
+"89b3f5826b5fd0be",
+"dd86a41eaa22c463",
+"fafca2fbba9d2f65",
+"0e7777133bbd5553",
+"0a483f9955cd2fbb"
 ],
 "https://www.iift.ac.in/": [
 "7324ed89ff79a132",
@@ -3390,7 +3400,8 @@
 "24fe20db9e7de712",
 "bc63d40833aba61d",
 "8e4fbcff9fb4b2bf",
-"60d38748b3b361f9"
+"60d38748b3b361f9",
+"d805cf81aeb8e18a"
 ],
 "https://www.greatlakes.edu.in/": [
 "ac363f1d5e10e75e",
@@ -3580,7 +3591,10 @@
 "6ea4f4ba999a11be",
 "d798d5aa139779a4",
 "4230aa679d231186",
-"017c3cdff7be2260"
+"017c3cdff7be2260",
+"947a2ad0907b02ab",
+"0485ad81c7e87e8d",
+"d7b0e4c6d78cc321"
 ],
 "https://news.google.com/rss/search?q=CAT+exam+IIM+when:2d&hl=en-IN&gl=IN&ceid=IN:en": [
 "7c9da7d4bf855b38",
@@ -3630,7 +3644,9 @@
 "7933044ed39fdcbe",
 "6ea4f4ba999a11be",
 "c06a6279e66dbded",
-"d798d5aa139779a4"
+"d798d5aa139779a4",
+"d7b0e4c6d78cc321",
+"7f80849c8861ba90"
 ],
 "https://news.google.com/rss/search?q=IIM+placements+when:2d&hl=en-IN&gl=IN&ceid=IN:en": [
 "3ae8fc502ab43b05",
@@ -3653,7 +3669,8 @@
 "e9f3ff6a2459ac06",
 "72270003dcade755",
 "555410a810891b56",
-"3acc38c87dd5bd03"
+"3acc38c87dd5bd03",
+"d7b0e4c6d78cc321"
 ],
 "https://news.google.com/rss/search?q=B-school+India+new+programme+launch+when:2d&hl=en-IN&gl=IN&ceid=IN:en": [
 "a59ee4b61195b7ac",
@@ -3770,7 +3787,12 @@
 "5d1e5c24284eb04c",
 "1ca8f6659b72ea5d",
 "e95104f5f85c8cfb",
-"88913e98f53f0c88"
+"88913e98f53f0c88",
+"3035dfdfa7c65ee7",
+"b6dd744d0a6a8deb",
+"40aca8d86cdb399c",
+"2139465fdbb06504",
+"d08f0d9063bf37a8"
 ],
 "https://ximb.edu.in/": [
 "7cced649c01e78ea",
@@ -3991,7 +4013,8 @@
 "190a618c6f39c0bb",
 "f80e77a2a83c3212",
 "05cc27add31fcf72",
-"a05bcc304b8ff852"
+"a05bcc304b8ff852",
+"0ea5a152b9446ea2"
 ]
 }
 }
