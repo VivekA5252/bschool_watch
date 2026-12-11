@@ -2477,7 +2477,8 @@
 "4938d0d8584f1fed",
 "2fd04a48af0bce4e",
 "1720f9fe2f2fe327",
-"d7c2482e8edd60b0"
+"d7c2482e8edd60b0",
+"ee4b0164b7165a0d"
 ],
 "https://fms.edu/": [
 "026d59311feb4176",
@@ -2878,7 +2879,12 @@
 "2fde0d883bad1e5c",
 "ea9b3df103eb3c29",
 "385c64be617ae08c",
-"5debc96824886829"
+"5debc96824886829",
+"7ec5b7f097818781",
+"bafa6992e1a33e0e",
+"79ba2783af2416f7",
+"a175063fd7df8a33",
+"659b1d853caae070"
 ],
 "https://www.iift.ac.in/": [
 "7324ed89ff79a132",
@@ -3698,7 +3704,8 @@
 "c3b2487b48f0712b",
 "b6dd744d0a6a8deb",
 "91ae2706b3128945",
-"1eaca251125f5bc7"
+"1eaca251125f5bc7",
+"de1dc644da59777e"
 ],
 "https://news.google.com/rss/search?q=CAT+exam+IIM+when:2d&hl=en-IN&gl=IN&ceid=IN:en": [
 "7c9da7d4bf855b38",
@@ -3753,7 +3760,8 @@
 "7f80849c8861ba90",
 "c3b2487b48f0712b",
 "94c6d91d8a124b1f",
-"cfbf853cf021f4ee"
+"cfbf853cf021f4ee",
+"de1dc644da59777e"
 ],
 "https://news.google.com/rss/search?q=IIM+placements+when:2d&hl=en-IN&gl=IN&ceid=IN:en": [
 "3ae8fc502ab43b05",
@@ -3783,7 +3791,8 @@
 "0f319b346bea7b79",
 "b18a8e8b54c1b467",
 "d652b836b33cff7b",
-"61318d5d404f493a"
+"61318d5d404f493a",
+"b5c0f21079eca005"
 ],
 "https://news.google.com/rss/search?q=B-school+India+new+programme+launch+when:2d&hl=en-IN&gl=IN&ceid=IN:en": [
 "a59ee4b61195b7ac",
@@ -3873,7 +3882,9 @@
 "32e7685d92d0f8f3",
 "5ac86300868acf9b",
 "5b0a98f10502d07a",
-"b156896e39881a62"
+"b156896e39881a62",
+"064914815c4e2a0e",
+"ace3144967b255c0"
 ],
 "https://news.google.com/rss/search?q=IIM+campus+OR+initiative+OR+MoU+when:2d&hl=en-IN&gl=IN&ceid=IN:en": [
 "3751cc88fd06fae9",
@@ -3936,7 +3947,10 @@
 "52c8efb8998379fe",
 "1be3d56148e502b4",
 "8c8fa2c6946a3190",
-"34e10b1e9c1e86fb"
+"34e10b1e9c1e86fb",
+"a31d6c3695075fcb",
+"de1dc644da59777e",
+"b5c0f21079eca005"
 ],
 "https://ximb.edu.in/": [
 "7cced649c01e78ea",
@@ -4165,7 +4179,8 @@
 "5c6fe9ab0e86979c",
 "7e756957511ca5a8",
 "fea05d9512b478e5",
-"14eb25a1bd59fda7"
+"14eb25a1bd59fda7",
+"cec01322cd90890a"
 ]
 }
 }
