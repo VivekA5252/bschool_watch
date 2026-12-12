@@ -2515,7 +2515,8 @@
 "03091c21c871f8a4",
 "cff9395198e95c01",
 "f178d6014ff30d3d",
-"0b304864301cc70c"
+"0b304864301cc70c",
+"603d05be5565b397"
 ],
 "https://fms.edu/": [
 "026d59311feb4176",
@@ -3008,7 +3009,13 @@
 "a009992a13a71697",
 "074d178263cb6b98",
 "a2dc3de6b19baf06",
-"22d9db4f296c6d9d"
+"22d9db4f296c6d9d",
+"0475add166608d54",
+"915783be40b8b568",
+"00595bbff13a7125",
+"3ab122ec98f9b6ec",
+"5f6eaab79dda0865",
+"671ccc65f330a92b"
 ],
 "https://www.iift.ac.in/": [
 "7324ed89ff79a132",
@@ -3443,7 +3450,21 @@
 "9b6715b41e681be6",
 "d69c202058322ad1",
 "66726aaa02f75418",
-"227d8692295df432"
+"227d8692295df432",
+"55059b334c653898",
+"abe044193698e0be",
+"357891bf8770b8e7",
+"4acab5eed38acba7",
+"3a385ffd60adaf08",
+"83094c8903c9be47",
+"be5dab2e91d0b38b",
+"6e697ffa4f38d481",
+"0128a6d7ec174744",
+"7ccd52710351fb0f",
+"e4c6bf6e76fce1b2",
+"a4a9193c5d4b1815",
+"fb41e4826bb22d30",
+"2e712d0f6d3fec31"
 ],
 "https://www.sibmpune.edu.in/": [
 "36b5d00b7b52e002",
@@ -4113,7 +4134,11 @@
 "8e8579d8e67d6f18",
 "46391fdf96ab2cf7",
 "92a93faacbb714e6",
-"f37056e7d5bedf7f"
+"f37056e7d5bedf7f",
+"114d00f6a40381e3",
+"5f2441a34dad4c2d",
+"66ac7a4301a423ae",
+"ae98db66f5771dda"
 ],
 "https://news.google.com/rss/search?q=IIM+campus+OR+initiative+OR+MoU+when:2d&hl=en-IN&gl=IN&ceid=IN:en": [
 "3751cc88fd06fae9",
@@ -4208,7 +4233,9 @@
 "92a93faacbb714e6",
 "62e55b8a79b32519",
 "691e4d58506e8e19",
-"b8a1bcf3d9784417"
+"b8a1bcf3d9784417",
+"66ac7a4301a423ae",
+"9d68ce73aaa47bd2"
 ],
 "https://ximb.edu.in/": [
 "7cced649c01e78ea",
@@ -4454,7 +4481,8 @@
 "9feefdda4063fb22",
 "75c4a3fe4c2ae166",
 "71fb82759dc4648d",
-"71bf9292475d6d16"
+"71bf9292475d6d16",
+"e2278df665af3e5b"
 ]
 }
 }
