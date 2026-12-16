@@ -2237,7 +2237,8 @@
 "c385ce3ce033b8e9",
 "4eb7d62a51eef73d",
 "3931b74cddab3fae",
-"ee5fed449f75d724"
+"ee5fed449f75d724",
+"be582a036d86e13c"
 ],
 "https://www.isb.edu/": [
 "6199e8710881b3c0",
@@ -2630,7 +2631,8 @@
 "129e21e34174eaff",
 "434b9795ecbbb0f6",
 "8d6a37a0dd1570fd",
-"fd09260532a37f8d"
+"fd09260532a37f8d",
+"ba60c98948e737d8"
 ],
 "https://fms.edu/": [
 "026d59311feb4176",
@@ -3440,7 +3442,12 @@
 "dca0848b41716f88",
 "2b891e16ff17dfdf",
 "5c6b2c8bf9e27cba",
-"a6b5163a5dbb953b"
+"a6b5163a5dbb953b",
+"bc2fef162a6b7a82",
+"28f63443c9ad6990",
+"c7d906411697edf9",
+"831a0c486df18122",
+"f77dc4af125fd1ad"
 ],
 "https://www.iift.ac.in/": [
 "7324ed89ff79a132",
@@ -4029,7 +4036,37 @@
 "c296c7592366b62e",
 "fbdc3fc41fda1727",
 "90484c8c106a7886",
-"dc9d2b9621f79da9"
+"dc9d2b9621f79da9",
+"bf456ef85b078a9b",
+"47e566816d9c7d74",
+"0782c7a8352441b0",
+"bf71fd376c876f84",
+"624e15f005d917fb",
+"79ce80cd71626621",
+"46b19390430b6cec",
+"919588316d09d124",
+"3191ddb3fbf1a71b",
+"04b5e74e55ba5694",
+"9a944524fc25bd8a",
+"1a2504edd7d4e37f",
+"73e3924244790979",
+"0833e490396e3fc1",
+"1172eecd25c9b4ca",
+"246ab2b0f2c61bd2",
+"b8834e6ef266d3b5",
+"7ca8683e5a75499b",
+"3ac56c38fa8795d2",
+"7ad1c21a95bbcbdd",
+"e5cf844e8a0a0387",
+"71504201bc830896",
+"c1c15591f6948d27",
+"46c6357f90fae78b",
+"df09ad687c5449ad",
+"7baf7c8fd5fb2f72",
+"b4d8d2c1415bb511",
+"6818a371c5e2783c",
+"9bb22ee697cf1c2e",
+"cbb59f327db50220"
 ],
 "https://www.sibmpune.edu.in/": [
 "36b5d00b7b52e002",
@@ -4519,7 +4556,8 @@
 "7f85c4a19906f811",
 "964eb3f1f06ab31d",
 "9fbd3b5c9d5bddd7",
-"7066598b7570e2b9"
+"7066598b7570e2b9",
+"230dfedf75179f3b"
 ],
 "https://news.google.com/rss/search?q=CAT+exam+IIM+when:2d&hl=en-IN&gl=IN&ceid=IN:en": [
 "7c9da7d4bf855b38",
@@ -4846,7 +4884,9 @@
 "9458ad69f197ad91",
 "3d080b32b9b8a10c",
 "b2075efe8eaeddcd",
-"6fd93257745ee9a4"
+"6fd93257745ee9a4",
+"694d52f3efb415ac",
+"a27f349b7e8172ce"
 ],
 "https://news.google.com/rss/search?q=IIM+campus+OR+initiative+OR+MoU+when:2d&hl=en-IN&gl=IN&ceid=IN:en": [
 "3751cc88fd06fae9",
@@ -5022,7 +5062,8 @@
 "c4bd9406eb1015b1",
 "31a6a4f5c52efddc",
 "6b8bccc669963d4a",
-"3e69e4cd4fdfe7be"
+"3e69e4cd4fdfe7be",
+"2bbf1b3cb0cc5137"
 ],
 "https://ximb.edu.in/": [
 "7cced649c01e78ea",
@@ -5316,7 +5357,8 @@
 "fb7f34054904890c",
 "70784aca98b94854",
 "2208647d79322808",
-"b956d8f0b144157c"
+"b956d8f0b144157c",
+"37e7acdaef63ad1a"
 ]
 }
 }
